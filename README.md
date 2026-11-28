@@ -11,8 +11,15 @@ TODO.
 
 ## Playtesting Reports
 ### Milestone 1
-#### Report 1
-TODO.
+#### Report 1 (Chezz)
+I enjoyed playing your game, and I think the movement and jumping controls were easy to understand. I found that I was able to kick both of the required items and complete the checklist, but I noticed a few things that could be improved.
+
+Bugs and suggestions:
+1. When I pressed the space bar once, the cat played the kicking animation twice instead of just once.
+2. The overall game background looked a little empty to me since there were no decorative items. I think by adding some of the furniture or wall decorations would make the level more interesting.
+3. When I kicked a required item, the empty checkbox disappeared and was replaced by a green checkmark. I think the checkmark should appear inside the box instead of replacing the entire box.
+
+
 
 #### Report 2
 TODO.
