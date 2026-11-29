@@ -11,7 +11,7 @@ TODO.
 
 ## Playtesting Reports
 ### Milestone 1
-#### Report 1 - Chezz
+#### Report 1 - [Chezz] (https://chezzthebat.itch.io/checkpoop-1-final)
 I enjoyed playing your game, and I think the movement and jumping controls were easy to understand. I found that I was able to kick both of the required items and complete the checklist, but I noticed a few things that could be improved.
 
 Bugs and suggestions:
@@ -21,7 +21,7 @@ Bugs and suggestions:
 
 
 
-#### Report 2 - Rodrigo Cruz
+#### Report 2 - [Rodrigo Cruz] (https://pearl-carp.itch.io/milestone-1-2d)
 Hi, I really enjoyed playing your game, and I think the movement, jumping, and kicking animations worked very well. The key controls were all easy to understand, and I did not notice any major problems with the gameplay itself.
 
 Bugs and suggestions:
