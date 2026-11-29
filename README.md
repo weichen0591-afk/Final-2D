@@ -11,7 +11,7 @@ TODO.
 
 ## Playtesting Reports
 ### Milestone 1
-#### Report 1 (Chezz)
+#### Report 1 - Chezz
 I enjoyed playing your game, and I think the movement and jumping controls were easy to understand. I found that I was able to kick both of the required items and complete the checklist, but I noticed a few things that could be improved.
 
 Bugs and suggestions:
@@ -21,8 +21,13 @@ Bugs and suggestions:
 
 
 
-#### Report 2
-TODO.
+#### Report 2 - Rodrigo Cruz
+Hi, I really enjoyed playing your game, and I think the movement, jumping, and kicking animations worked very well. The key controls were all easy to understand, and I did not notice any major problems with the gameplay itself.
+
+Bugs and suggestions:
+1. I noticed that the timer in the top-right corner was not fully inside its background box. To fix that, I think adjusting the UI position or anchor settings would help keep the timer inside the box and make it easier to read.
+
+
 
 ### Milestone 2
 #### Report 1
