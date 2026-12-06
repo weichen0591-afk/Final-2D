@@ -4,10 +4,12 @@ Wei Chen, He/Him
 
 ### Milestone 1
 One technical problem I encountered while building my final game was that sometimes my cat could not jump even when it was standing on the ground. At first, I thought something above the cat was blocking it, or there was something wrong with my collider settings. However, after testing the game several times in different locations, I noticed that the problem could also happen when there was nothing above the cat. Therefore, I went back to my Player.cs script and checked how the game determines whether the player is standing on the ground. I realized that the OnCollisionEnter2D() method only checks when a collision first happens, which might cause the _isGrounded variable to become incorrect in some situations.
+
 To solve this problem, I added an OnCollisionStay2D() method to my Player class. Inside this method, I used a for loop to check all the collision contact points with objects that have the Ground tag. Additionally, I detected if the normal Y of the contact was higher than 0.5f and if the vertical velocity of the player was lower or equal to 0.0f. If both conditions were met, I set _isGrounded to true. This allowed the game to keep checking whether the cat was standing on a surface instead of only checking when the collision first happened. After making these changes, I tested my game again, and the jumping worked much better. Through this experience, I learned that a problem in gameplay is not always caused by the settings in Unity. Sometimes, I need to go back to my code and think carefully about when a method runs and how it affects the game.
 
 ### Milestone 2
 One technical problem I encountered while working on my final project was the item rarity scoring system. At first, I used a switch statement in the Kicked() method in GameController.cs to add one point for Common items, two points for Uncommon items, and three points for Rare items. However, when I tested my game and looked at the Game Over screen, I noticed that the numbers did not match the multiplier labels. The final score was correct, but the way the numbers were displayed was confusing. After looking at the UI more carefully, I realized that I should count the number of items kicked instead of directly adding their weighted points during gameplay.
+
 To solve this problem, I changed all three cases in my switch statement to increase their variables by one. Then, in the EndGame() method, I calculated the final score using _commonPoints + (_uncommonPoints * 2) + (_rarePoints * 3). After making these changes, I tested the game again and kicked three items from each rarity category. My final score was 18, which was the correct result. Through this problem, I learned that even when a calculation is correct, I still need to pay attention to how the information is displayed to the player.
 
 ## Playtesting Reports
@@ -37,7 +39,7 @@ Hi Matthew, I really enjoyed playing your game, and I liked how you placed many 
 Bugs and suggestions:
 1. I noticed that the timer in the top-right corner displays too many decimal places while counting down. I think changing it to display only whole seconds would make it cleaner and easier for the player to read.
 
-#### Report 2 [Christine Chen](https://clay-k-dale.itch.io/final-2d-m2)
+#### Report 2 - [Christine Chen](https://clay-k-dale.itch.io/final-2d-m2)
 Hi Christine, I really enjoyed playing your game, especially the lighting effects and the way you designed your room. I think the rarity system, explosion effects, and final score worked well, but I noticed a few small problems during my playtest.
 
 Bugs and suggestions:
