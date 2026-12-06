@@ -7,7 +7,8 @@ One technical problem I encountered while building my final game was that someti
 To solve this problem, I added an OnCollisionStay2D() method to my Player class. Inside this method, I used a for loop to check all the collision contact points with objects that have the Ground tag. Additionally, I detected if the normal Y of the contact was higher than 0.5f and if the vertical velocity of the player was lower or equal to 0.0f. If both conditions were met, I set _isGrounded to true. This allowed the game to keep checking whether the cat was standing on a surface instead of only checking when the collision first happened. After making these changes, I tested my game again, and the jumping worked much better. Through this experience, I learned that a problem in gameplay is not always caused by the settings in Unity. Sometimes, I need to go back to my code and think carefully about when a method runs and how it affects the game.
 
 ### Milestone 2
-TODO.
+One technical problem I encountered while working on my final project was the item rarity scoring system. At first, I used a switch statement in the Kicked() method in GameController.cs to add one point for Common items, two points for Uncommon items, and three points for Rare items. However, when I tested my game and looked at the Game Over screen, I noticed that the numbers did not match the multiplier labels. The final score was correct, but the way the numbers were displayed was confusing. After looking at the UI more carefully, I realized that I should count the number of items kicked instead of directly adding their weighted points during gameplay.
+To solve this problem, I changed all three cases in my switch statement to increase their variables by one. Then, in the EndGame() method, I calculated the final score using _commonPoints + (_uncommonPoints * 2) + (_rarePoints * 3). After making these changes, I tested the game again and kicked three items from each rarity category. My final score was 18, which was the correct result. Through this problem, I learned that even when a calculation is correct, I still need to pay attention to how the information is displayed to the player.
 
 ## Playtesting Reports
 ### Milestone 1
@@ -30,14 +31,27 @@ Bugs and suggestions:
 
 
 ### Milestone 2
-#### Report 1
-TODO.
+#### Report 1 - [Matthew Salvador](https://randomroll14.itch.io/final-2d-milestone2)
+Hi Matthew, I really enjoyed playing your game, and I liked how you placed many items around the map for the player to kick. The movement, explosion effects, and rarity system worked well, and the final score was calculated correctly.
 
-#### Report 2
-TODO.
+Bugs and suggestions:
+1. I noticed that the timer in the top-right corner displays too many decimal places while counting down. I think changing it to display only whole seconds would make it cleaner and easier for the player to read.
+
+#### Report 2 [Christine Chen](https://clay-k-dale.itch.io/final-2d-m2)
+Hi Christine, I really enjoyed playing your game, especially the lighting effects and the way you designed your room. I think the rarity system, explosion effects, and final score worked well, but I noticed a few small problems during my playtest.
+
+Bugs and suggestions:
+1. I noticed that after kicking a required item, the check mark appeared without its background box. I think keeping the box visible and placing the check mark inside it would make the checklist clearer.
+2. Sometimes when I jumped, the cat automatically performed the kicking animation even though I did not press the kick button. I think checking the Animator transitions and the keyboard input in the Player script could help fix this problem.
+
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
 - [Ninja cat sprites](https://opengameart.org/content/cat-fighter-sprite-sheet)
 - [Food sprites](https://ghostpixxells.itch.io/pixelfood)
 - [More food and item sprites](https://ipixl.itch.io/pixel-art-items-part-1)
+
+### Background Music
+- Music: [Monkeys Spinning Monkeys](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011)
+- Author: Kevin MacLeod (incompetech.com)
+- License: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)

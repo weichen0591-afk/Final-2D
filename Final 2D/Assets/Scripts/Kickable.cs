@@ -19,6 +19,11 @@ public class Kickable : MonoBehaviour
     private bool _wasKicked;
     private GameController _gameController;
 
+    public ItemRarity GetRarity()
+    {
+        return _rarity;
+    }
+
     // ------------------------------------------------------------------------
     // You don't need to code in this method :)
     private void Start ()
@@ -36,20 +41,29 @@ public class Kickable : MonoBehaviour
         _rigidbody.AddForce(force, ForceMode2D.Impulse);
 
         // Let the GameController know this object was kicked.
-        _gameController.Kicked(gameObject);
+        _gameController.Kicked(gameObject, _rarity);
     }
 
     // ------------------------------------------------------------------------
     private void OnCollisionEnter2D(Collision2D collision)
     {
         // If this object was kicked, explode.
+        if (_wasKicked)
+        {
+            _wasKicked = false;
+            Explode();
+        }
     }
 
     // ------------------------------------------------------------------------
     private void Explode()
     {
         // Create the explosion VFX.
+        GameObject explosion = Instantiate(_explosionVfxPrefab);
+        explosion.transform.position = transform.position;
+
 
         // Destroy this item.
+        Destroy(gameObject);
     }
 }
